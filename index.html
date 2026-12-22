@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fatima Marayam</title>
+<meta name="description" content="Portfolio of Fatima Marayam, computer science student at Namal University: AI, full-stack and security projects, certificates and awards.">
+<meta property="og:title" content="Fatima Marayam">
+<meta property="og:description" content="AI, full-stack and security projects by a computer science student, artist and calligrapher.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 1 31 16 16 31 1 16Z' fill='%23ff4d00'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;700&family=Phudu:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light;--g:#f4f4f4;--k:#050607;--lime:#c8ff00;--or:#ff4d00;--pad:max(1.6vw,14px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:#fff;color:var(--k);font:500 18px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:Phudu,Impact,sans-serif;text-transform:uppercase;line-height:1.08;margin:0;font-weight:700;letter-spacing:-.01em}
+p,ul,ol,figure{margin:0;padding:0;list-style:none}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;border:0}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.w{padding-inline:var(--pad);max-width:1800px;margin:auto}
+.tile{background:var(--g);border-radius:8px;box-shadow:0 4px 5px #0000002e}
+.sq{width:52px;height:52px;display:grid;place-items:center;transition:background .2s}
+.sq:hover{background:var(--lime)}
+.sq svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 38px;background:var(--k);color:#fff;font-weight:700;text-transform:uppercase;font-size:16px;text-decoration:none;border-radius:8px;transition:background .2s,color .2s}
+.btn:hover{background:var(--lime);color:var(--k)}
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--g);border-bottom:1px dashed #cfcfcf}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:100px}
+.logo{display:flex;align-items:center;gap:20px;padding:0 28px;height:68px;font:700 28px Phudu,sans-serif;text-decoration:none;text-transform:uppercase}
+.logo i{width:20px;height:20px;background:var(--or);transform:rotate(45deg);box-shadow:7px -7px 0 var(--lime)}
+.soc,.hr{display:flex;gap:10px;align-items:center}.hr{gap:28px}
+#menu{position:fixed;inset:0;z-index:40;background:var(--k);color:#fff;padding:28px max(5vw,20px);overflow:auto;border:0;width:100%;height:100%;max-width:none;max-height:none}
+#menu .x{background:none;color:#fff;min-height:48px;padding:0 4px;float:right;font-weight:700;text-transform:uppercase}
+#menu nav{clear:both;padding-top:3vh}
+#menu nav a{display:block;font:700 clamp(38px,8.5vh,80px)/1.15 Phudu,sans-serif;text-transform:uppercase;text-decoration:none}
+#menu nav a:hover{color:var(--lime)}
+/* hero */
+.hero{background:var(--g);position:relative;overflow:hidden;padding-bottom:48px}
+  .hero h1{font-size:22.2vw;line-height:.8;padding-top:clamp(56px,8vw,130px);text-align:center;white-space:nowrap;margin-inline:-1vw}
+.stage{display:grid;grid-template-columns:minmax(230px,280px) minmax(0,1fr) minmax(230px,280px);align-items:end;margin-top:-3.4vw}
+.me{justify-self:center;width:min(100%,640px);display:block;height:auto}
+.hi{padding:36px 20px 28px;background:var(--g);z-index:2}
+.hi h2{font-size:27px;line-height:1.14;margin-bottom:22px}
+.hi li{display:flex;gap:10px;align-items:center;margin-top:12px;color:#33373d}
+.hi svg{width:19px;flex:none;stroke:currentColor;stroke-width:1.500}
+.st{padding:18px;z-index:2}
+.st div{padding:20px;margin-bottom:14px}.st div:last-child{margin:0}
+.st .kk{background:var(--k);color:#fff}
+.num{display:block;font:600 46px/1 Phudu,sans-serif;margin-bottom:8px}
+.line{height:1px;background:#d6d6d6;position:relative}
+.line::after{content:"";position:absolute;left:50%;top:-24px;width:12px;height:12px;border-radius:50%;background:var(--or);border:18px solid var(--g);box-shadow:0 0 0 1px #d6d6d6;box-sizing:content-box;margin-left:-24px}
+.mid{text-align:center;padding-top:62px}
+.mid .big{font-size:clamp(32px,4vw,56px);color:transparent;-webkit-text-stroke:1.200px var(--k);max-width:22ch;margin:0 auto 28px;letter-spacing:.02em}
+/* about */
+.say{max-width:1080px;margin:auto;text-align:center;font-size:clamp(34px,5.300vw,72px);padding-block:clamp(72px,9vw,140px)}
+.say span{color:#b3b3b3;transition:color .25s}.say .on{color:var(--k)}
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding-bottom:clamp(72px,9vw,130px)}
+.ab .art{border-radius:10px;overflow:hidden;background:var(--or);min-height:560px;display:flex}
+.ab .art svg{width:100%;height:100%}
+.ab p{font-size:20px;color:#33373d;max-width:62ch;margin-bottom:30px}
+.ring{width:min(400px,100%);aspect-ratio:1;border-radius:50%;border:1px solid #d6d6d6;box-shadow:0 5px 5px #0000002a;display:grid;place-content:center;text-align:center;overflow:hidden;position:relative}
+.ring .big{font-size:150px;line-height:.9;position:relative}.ring b{position:relative}
+.ring::before{content:"";position:absolute;width:52%;aspect-ratio:1;border-radius:50%;background:var(--or);left:-22%;bottom:-16%}
+/* black skills */
+.blk{background:var(--k);color:#fff}
+.mq{overflow:hidden;padding:clamp(64px,8vw,110px) 0 30px;border-bottom:1px solid #1d1f22}
+.mq div{display:flex;width:max-content;animation:mq 32s linear infinite}
+.mq span{font:700 clamp(80px,11.500vw,160px)/1 Phudu,sans-serif;text-transform:uppercase;padding-right:.35em;white-space:nowrap}
+.mq span:nth-child(even){color:transparent;-webkit-text-stroke:1.500px #fff}
+@keyframes mq{to{transform:translateX(-50%)}}
+.pills{padding-block:clamp(56px,7vw,110px)}
+.pill{display:grid;grid-template-columns:90px minmax(0,1fr) minmax(0,40%);gap:28px;align-items:center;border:1px solid #2b2e33;border-radius:170px;padding:28px 30px 28px 60px;margin-bottom:56px;transition:border-color .3s}
+.pill:last-child{margin:0}.pill:hover{border-color:var(--lime)}
+.pill>svg{width:100%;aspect-ratio:2.150;border-radius:130px;display:block}
+.pill h3{font-size:clamp(32px,4.100vw,58px)}
+.pill i{height:1px;width:60px;background:#fff;position:relative}.pill i::after{content:"";position:absolute;right:0;top:-3px;border-left:8px solid #fff;border-block:3.500px solid transparent}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+.tags li{border:1px solid currentColor;border-color:#8884;border-radius:40px;padding:5px 16px;font-size:15px;display:flex;align-items:center;gap:9px}
+.tags li::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+/* works */
+.works{position:relative;overflow:clip;padding-block:120px}
+.works>.big{position:sticky;top:26vh;font-size:33vw;line-height:.8;text-align:center;height:0;overflow:visible;white-space:nowrap}
+.cards{position:relative;display:grid;grid-template-columns:46.500% 46.500%;justify-content:space-between;row-gap:90px;padding-top:60px}
+.cards article{padding:28px;align-self:start}.cards article:nth-child(even){margin-top:220px}.cards article:nth-child(odd):not(:first-child){margin-top:-130px}
+.cards h3{font-size:28px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.cards h3 a{width:44px;height:44px;border-radius:50%;background:#dedede;display:grid;place-items:center;flex:none}
+.cards h3 a:hover{background:var(--lime)}
+.cards h3 svg{width:16px;fill:none;stroke:currentColor;stroke-width:2}
+.cards article>svg{width:100%;height:auto;border-radius:8px;display:block;margin:22px 0 18px}
+.cards p{font-size:17px;color:#33373d}
+/* awards */
+.aw{padding-block:clamp(72px,9vw,130px)}
+.aw h2,.jo h2{font-size:clamp(44px,7.500vw,110px)}
+.fl{display:flex;flex-wrap:wrap;gap:10px;margin:34px 0 20px}
+.fl button,#more{min-height:46px;padding:0 22px;border-radius:40px;border:1px solid #3a3d42;background:none;color:#fff}
+.fl [aria-pressed=true]{background:var(--lime);color:var(--k);border-color:var(--lime);font-weight:700}
+.row{display:grid;grid-template-columns:70px minmax(0,1.250fr) minmax(0,1fr) 110px;gap:20px;padding:24px 0;border-bottom:1px solid #1f2226;font-size:21px;align-items:baseline;transition:color .2s}
+.row:hover{color:var(--lime)}
+.row span{color:#b9bdc3;font-size:18px}.row time{text-align:right;font-size:18px}
+#more{margin-top:34px;background:#fff;color:var(--k);font-weight:700}
+[hidden]{display:none!important}
+/* journey */
+.jo{padding-block:clamp(72px,9vw,130px)}
+.jo ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:44px}
+.jo li{padding:32px}.jo h3{font-size:29px;margin:10px 0 2px}.jo p{color:#33373d;margin-top:12px;font-weight:400}
+.jo li:first-child{background:var(--lime)}
+/* footer */
+footer .w{padding-block:clamp(72px,9vw,130px) 32px}
+.mail{font:700 clamp(23px,5.600vw,92px)/1.100 Phudu,sans-serif;text-decoration:none;display:block;margin:20px 0 40px;text-transform:uppercase;overflow-wrap:anywhere}
+.mail:hover{color:var(--lime)}
+.ft{display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;align-items:center;border-top:1px solid #2b2e33;padding:28px 76px 0 0}
+.ft .sq{color:var(--k)}
+#top{position:fixed;right:28px;bottom:28px;width:48px;height:48px;border-radius:50%;background:var(--lime);display:grid;place-items:center;z-index:15;box-shadow:0 6px 14px #0004;opacity:0;pointer-events:none;transition:opacity .2s;color:var(--k)}
+#top.on{opacity:1;pointer-events:auto}#top svg{width:14px;fill:none;stroke:currentColor;stroke-width:2}
+@media(max-width:991px){header .soc{display:none}
+.stage{grid-template-columns:1fr 1fr;gap:16px;align-items:stretch}.me{grid-column:1/-1;order:-1;margin-bottom:-16px}
+.pill{grid-template-columns:minmax(0,1fr) minmax(0,42%);padding:22px 24px 22px 44px;margin-bottom:28px}.pill i{display:none}}
+@media(max-width:700px){body{font-size:17px}header .w{min-height:80px}.hr{gap:12px}.btn{padding:0 22px;min-height:50px;font-size:15px}.logo{padding:0 16px;height:52px;font-size:22px}
+.stage,.ab,.jo ol,.cards{grid-template-columns:minmax(0,1fr)}
+.ab .art{min-height:0;aspect-ratio:1}.ab p{font-size:18px}
+.pill{grid-template-columns:minmax(0,1fr);border-radius:40px;padding:26px}.pill>svg{order:-1}
+.cards{row-gap:28px;padding-top:26vw}.cards article:nth-child(n){margin-top:0}
+.works{padding-block:64px}.works>.big{position:static;height:auto;margin-bottom:-22vw}
+.row{grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;font-size:18px;padding:18px 0}.row em{display:none}.row span{grid-row:2;grid-column:1/-1;font-size:16px}.row time{font-size:16px}
+#top{right:16px;bottom:16px}}
+@media(max-width:420px){.hr .btn{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mq div{animation:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a class="logo tile" href="#top0"><i></i>Fatima</a>
+<div class="soc"><a class="tile sq" href="https://www.linkedin.com/in/fatima-marayam-b92203456" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10v7M7 7v.01M11 17v-7M11 13c0-4 6-4 6 0v4"/></svg></a><a class="tile sq" href="https://github.com/fatimamarayam" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2M15 21v-3c0-1 0-2-.6-2.600 3-.3 5.600-1.400 5.600-6A4.600 4.600 0 0 0 18.700 6 4.300 4.300 0 0 0 18.600 3S17.500 2.600 15 4.300a12 12 0 0 0-6 0C6.500 2.600 5.400 3 5.400 3A4.300 4.300 0 0 0 5.300 6 4.600 4.600 0 0 0 4 9.400c0 4.600 2.600 5.700 5.600 6C9 16 9 17 9 18v3"/></svg></a><a class="tile sq" href="mailto:fatimamaryam1094@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3ZM3 7l9 7 9-7"/></svg></a></div>
+<div class="hr"><button class="tile sq" id="mo" type="button" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="4" d="M4 4v.01M12 4v.01M20 4v.01M4 12v.01M12 12v.01M20 12v.01M4 20v.01M12 20v.01M20 20v.01"/></svg></button><a class="btn" href="#contact">Contact me</a></div>
+</div></header>
+<dialog id="menu" aria-label="Menu"><button class="x" type="button">Close</button><nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#works">Works</a><a href="#awards">Awards</a><a href="#journey">Journey</a><a href="#contact">Contact</a></nav></dialog>
+
+<main id="top0">
+<section class="hero"><h1>Developer</h1>
+<div class="w"><div class="stage">
+<div class="hi tile"><h2>Hello! I’m Fatima, an AI and full-stack developer.</h2><ul><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1v6M10 13v6M1 10h6M13 10h6"/></svg>AI agents</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1v6M10 13v6M1 10h6M13 10h6"/></svg>Web development</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1v6M10 13v6M1 10h6M13 10h6"/></svg>Cybersecurity</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1v6M10 13v6M1 10h6M13 10h6"/></svg>Mobile apps</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1v6M10 13v6M1 10h6M13 10h6"/></svg>Calligraphy and art</li></ul></div>
+<svg class="me" viewBox="110 0 620 655" role="img" aria-label="Fatima Marayam"><defs><filter id="sf"><feGaussianBlur stdDeviation="1.6"/></filter><mask id="mk" maskUnits="userSpaceOnUse" x="0" y="0" width="800" height="800"><path filter="url(#sf)" fill="#fff" d="M392 13C432 12 462 32 475 60C485 82 486 108 485 135C483 165 490 190 497 218C504 250 508 275 514 297C528 303 540 306 556 311C585 320 612 335 621 352C625 362 622 370 624 378C640 420 652 470 664 525C675 575 690 615 699 652L699 670L139 670C142 640 146 610 150 575C157 530 168 480 180 435C190 395 200 365 214 349C228 338 250 334 267 330L269 308C258 300 250 294 244 287C262 272 262 232 270 210C278 188 290 172 299 158C294 130 294 96 303 70C317 32 352 13 392 13Z"/></mask></defs><image href="photo.jpg" width="800" height="800" mask="url(#mk)"/></svg>
+<div class="st tile"><div class="tile"><span class="num" data-n="12">12</span>Projects built</div><div class="tile kk"><span class="num" data-n="33">33</span>Awards and certificates</div><div class="tile"><span class="num" data-n="11">11</span>Universities at Codex, the event I led</div></div>
+</div></div>
+<div class="line"></div>
+<div class="mid w"><p class="big">AI, security and data systems people can use.</p><a class="btn" href="#works">View projects</a></div>
+</section>
+
+<section id="about" class="w">
+<h2 class="say">I turn real problems into working software, from AI agents that research business leads to systems that guard a network.</h2>
+<div class="ab"><div class="art"><svg id="art" viewBox="0 0 600 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A calligraphy stroke whose diamond dots become a connected network"></svg></div>
+<div><p>I’m a computer science student at Namal University. For my final year project I’m building Leadora, a platform where AI agents find and qualify business leads. It answers a real industry problem set by Tkxel, our industrial supervisors.</p>
+<p>As an intern at Century Paper &amp; Board Mills, I built an AI-assisted recruitment system, a network discovery tool, and an incident response system that blocked rogue devices.</p>
+<p>I’m also an artist and calligrapher who has won several competitions, and I was Vice President of the Namal Computing Society.</p>
+<div class="ring"><span class="big">5</span><b>First-place finishes in art<br>and calligraphy</b></div></div></div>
+</section>
+
+<section id="skills" class="blk"><h2 class="mq" aria-label="Skills"><div aria-hidden="true"><span>Skills –</span><span>Skills –</span><span>Skills –</span><span>Skills –</span><span>Skills –</span><span>Skills –</span><span>Skills –</span><span>Skills –</span></div></h2>
+<div class="w pills" id="sk"></div></section>
+
+<section id="works" class="works"><h2 class="big">Works</h2><div class="w cards" id="pl"></div></section>
+
+<section id="awards" class="blk"><div class="w aw"><h2>Awards and certificates</h2><div class="fl" id="af" role="group" aria-label="Filter awards"></div><div id="al"></div><button id="more" type="button">Show all</button></div></section>
+
+<section id="journey" class="w jo"><h2>Journey</h2><ol>
+<li class="tile">Jul to Aug 2026<h3>Full Stack and AI Automation Intern</h3>Century Paper &amp; Board Mills, Lahore<p>Built a recruitment system with CV parsing and scoring, a Python and Nmap discovery tool, and threat detection with real-time alerts.</p></li>
+<li class="tile">Sep 2025 to Jun 2026<h3>Brand Ambassador</h3>EasyLife Business Centre<p>Represented the company at Namal, ran campus seminars, and connected students with internships.</p></li>
+<li class="tile">Dec 2023 to Dec 2024<h3>Head of Art Gallery, Rumi House</h3>Namal University<p>Led the gallery’s design and decoration, exhibition layouts and events.</p></li>
+<li class="tile">Sep 2023 to May 2024<h3>Vice President</h3>Namal Computing Society<p>Led planning for Codex, with contests in prompt engineering, programming, graphic design and gaming.</p></li>
+</ol></section>
+</main>
+
+<footer id="contact" class="blk"><div class="w"><p>Have an internship, a role or a research idea? Write to me.</p>
+<a class="mail" href="mailto:fatimamaryam1094@gmail.com">fatimamaryam1094<wbr>@gmail.com</a>
+<div class="ft"><span>Fatima Marayam, Lahore, Pakistan</span><div class="soc"><a class="tile sq" href="https://www.linkedin.com/in/fatima-marayam-b92203456" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10v7M7 7v.01M11 17v-7M11 13c0-4 6-4 6 0v4"/></svg></a><a class="tile sq" href="https://github.com/fatimamarayam" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2M15 21v-3c0-1 0-2-.6-2.600 3-.3 5.600-1.400 5.600-6A4.600 4.600 0 0 0 18.700 6 4.300 4.300 0 0 0 18.600 3S17.500 2.600 15 4.300a12 12 0 0 0-6 0C6.500 2.600 5.400 3 5.400 3A4.300 4.300 0 0 0 5.300 6 4.600 4.600 0 0 0 4 9.400c0 4.600 2.600 5.700 5.600 6C9 16 9 17 9 18v3"/></svg></a><a class="tile sq" href="mailto:fatimamaryam1094@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3ZM3 7l9 7 9-7"/></svg></a></div></div></div></footer>
+<a id="top" href="#top0" aria-label="Back to top"><svg viewBox="0 0 14 9" aria-hidden="true"><path d="M1 8l6-6 6 6"/></svg></a>
+
+<script>
+{
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const mk=(C,R,W,L)=>{const d=(x,y,r,c)=>`<path d="M${x} ${y-r}L${x+r} ${y}L${x} ${y+r}L${x-r} ${y}Z" fill="${c}"/>`,r=(x,y,w,h,c)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="${c}"/>`,l=(p,c=L,w=4)=>`<polyline points="${p}" fill="none" stroke="${c}" stroke-width="${w}"/>`;return {
+lead:l('50,90 130,50 210,100 290,60 350,90')+d(50,90,14,W)+d(130,50,18,C)+d(210,100,18,C)+d(290,60,26,R)+d(350,90,12,W),
+cv:r(60,25,100,130,W)+r(75,42,45,10,C)+[64,80,96,112].map(y=>r(75,y,70,6,'#cfcfcf')).join('')+[[45,150,C],[75,110,C],[105,130,R]].map(([y,w,c])=>r(200,y,w,16,c)).join(''),
+net:l('20,100 110,100 135,45 165,145 190,100 260,100 280,75 300,100 380,100',C,6)+d(280,75,12,R),
+diet:`<circle cx="200" cy="90" r="62" fill="${W}"/><path d="M200 90V28A62 62 0 0 1 254 121Z" fill="${R}"/><path d="M200 90L254 121A62 62 0 0 1 146 121Z" fill="${C}"/>`,
+cls:r(110,25,180,100,W)+r(125,40,70,8,C)+r(125,58,110,8,'#cfcfcf')+[130,177,223,270].map((x,i)=>`<circle cx="${x}" cy="148" r="14" fill="${i==2?R:C}"/>`).join(''),
+app:r(155,15,90,150,W)+r(167,32,66,42,C)+r(167,84,66,10,'#cfcfcf')+r(167,102,44,10,'#cfcfcf')+r(167,130,66,20,R),
+comp:l('200,40 130,95 90,145')+l('130,95 170,145')+l('200,40 270,95 270,145')+d(200,40,20,R)+[[130,95],[270,95]].map(a=>d(...a,16,C)).join('')+[[90,145],[170,145],[270,145]].map(a=>d(...a,12,W)).join(''),
+voip:l('80,130 200,50 320,130')+l('80,130 320,130')+r(170,30,60,40,C)+r(50,112,60,36,W)+r(290,112,60,36,W)+d(200,130,12,R),
+fim:r(70,35,110,110,W)+r(220,35,110,110,W)+[55,75,95,115].map((y,i)=>r(85,y,80,8,'#a8a8a8')+r(235,y,80,8,i==2?R:'#a8a8a8')).join(''),
+db:[40,80,120].map(y=>r(80,y,100,28,C)).join('')+l('180,94 240,94',L)+`<circle cx="270" cy="60" r="22" fill="${W}"/><circle cx="310" cy="100" r="26" fill="${R}"/><circle cx="262" cy="128" r="20" fill="${W}"/>`,
+cpu:l('30,90 370,90')+[45,110,175,240,305].map((x,i)=>r(x,55,50,70,i==2?R:i%2?C:W)).join(''),
+sec:`<path d="M200 20L265 45V95Q265 140 200 165Q135 140 135 95V45Z" fill="${C}"/>`+l('170,92 193,116 235,68',W,10)}};
+
+const G='https://github.com/fatimamarayam/';
+const P=[
+['Leadora','AI agents research companies, score them as leads and draft outreach. A person approves every email. Final year project with Tkxel.','LangGraph, FastAPI, React, PostgreSQL','AI','lead',G+'AI-Assisted-B2B-Lead-Generation-and-Outreach-Platform'],
+['Century CV Analyzer','A recruitment portal that reads PDF and Word CVs, scores them per job and tracks candidates to offer.','Flask, SQLite, JavaScript','Web and mobile','cv',G+'century-cv-analyzer'],
+['NetPulse','Pings network devices every 30 seconds, shows live status and emails alerts when a critical one drops.','Flask, Chart.js','Security and networks','net',G+'NetPulse---Network-Ping-Monitor'],
+['Smart Diet Recommendation','Machine learning that suggests personal diet plans from user inputs.','Python, Scikit-learn, Pandas','AI','diet'],
+['AI Virtual Classroom','Automated attendance tracking and instant answers to student questions.','Python, Jupyter Notebook','AI','cls'],
+['Alumora','A mobile app designed and built for my Mobile App Development course.','Mobile app, UI design','Web and mobile','app'],
+['File Integrity Monitor','Detects unauthorized file changes in real time by checking hashes.','Bash, Python, Kali Linux','Security and networks','fim'],
+['Linux Hardening','Security auditing and runtime threat detection for Linux systems.','Lynis, Falco, Bash','Security and networks','sec'],
+['Enterprise VoIP Network','A simulated company network with voice calls and traffic priorities.','Cisco Packet Tracer, Wireshark','Security and networks','voip'],
+['RISC-V Processor','A 5-stage pipelined processor, designed and verified in simulation.','Verilog, ModelSim','Systems','cpu'],
+['Compiler','A full pipeline from lexical analysis to intermediate code.','C++, Python, Flex, Bison','Systems','comp'],
+['Hybrid Database','SQL and NoSQL combined for a large freelance marketplace.','SQL, MongoDB, Oracle','Systems','db']];
+const A=[
+['AWS Hackathon','University of Mianwali','Dec 2026','Competitions'],
+['Intro to LangChain, Python','LangChain','Nov 2026','Courses'],
+['Introduction to Deep Agents','LangChain','Nov 2026','Courses'],
+['LangSmith Essentials','LangChain','Nov 2026','Courses'],
+['Ideathon','Namal Idea Club','May 2026','Competitions'],
+['Graphic designer','Certificate of participation','Dec 2025','Competitions'],
+['Neo4j Fundamentals','GraphAcademy','Jul 2025','Courses'],
+['Girls Boss of the Year','Namal Idea Club','May 2025','Awards'],
+['1st, pot painting and recycling','Namal Environmental Club','May 2025','Awards'],
+['Research poster presenter','AI Horizon Symposium, Rawalpindi Women University','May 2025','Competitions'],
+['AI for Beginners','HP LIFE','May 2025','Courses'],
+['Social Media Marketing','HP LIFE','May 2025','Courses'],
+['Decor Head shield and Best Balochi Dress','Cultural Fest, Namal Society for Social Impact','Apr 2025','Awards'],
+['Calligraphy competition','NDC, Iqbal Day and Jashn-e-Rekhta','Apr 2025','Competitions'],
+['World Water Day video competition','COMSATS and UNESCO','Apr 2025','Competitions'],
+['Arts exhibition shield','International Seerah Conference','Feb 2025','Awards'],
+['10th, cybersecurity and CTF workshop','Team RDX and Namal University','Jan 2025','Competitions'],
+['Prompt engineer, 3rd Codex','Namal Computing Society','2025','Events'],
+['Math Carnival','Certificate of participation','2025','Competitions'],
+['C++ Design Patterns: Behavioral','LinkedIn Learning','Dec 2024','Courses'],
+['C++ Design Patterns: Creational','LinkedIn Learning','Dec 2024','Courses'],
+['Calligraphy exhibition shield','International Arabic Day Conference','Dec 2024','Awards'],
+['Event management, 2nd Codex','Namal Computing Society','2024','Events'],
+['Event manager and decor head','Cultural Fest, Namal Society for Social Impact','2024','Events'],
+['Vice President, 1st Codex','Namal Computing Society','2023','Events'],
+['Bright Star, Iqbal and Science Day','Talent of Pakistan','Nov 2021','Awards'],
+['International CATS Art Contest','iCATS','May 2021','Competitions'],
+['International Kangaroo Mathematics Contest','Certificate','Sep 2017','Competitions'],
+['1st, calligraphy and painting','Namal Idea Club','','Awards'],
+['1st, calligraphy and painting','Namal Literary Society','','Awards'],
+['Event manager, Pink Day','Namal Society for Social Impact','','Events'],
+['Gen AI: Beyond the Chatbot','Google Cloud Skills Boost','','Courses'],
+['Prepare Data for ML APIs','Google Cloud skill badge','','Courses']];
+
+const K='#0c0d0f',Y='#c8ff00',O='#ff4d00';
+const pal=[[K,mk(Y,O,'#fff','#777')],[O,mk(K,Y,'#fff','#8a2a00')],[Y,mk(K,O,'#fff','#7d9e00')]];
+const art=(p,i,x='')=>{const [bg,s]=pal[i%3];return `<svg viewBox="0 0 400 180" ${x} aria-hidden="true"><rect x="-300" y="-300" width="1000" height="800" fill="${bg}"/>${s[p]}</svg>`};
+const tags=a=>`<ul class="tags">${a.map(t=>`<li>${t}</li>`).join('')}</ul>`;
+$('sk').innerHTML=[['AI and data',['LangGraph','LangChain','Scikit-learn','Pandas','n8n'],'lead'],['Web and mobile',['Python','Flask','FastAPI','React','JavaScript','Flutter'],'app'],['Security and networks',['Linux','Nmap','Lynis','Falco','Wireshark','Packet Tracer'],'sec'],['Systems and databases',['C++','Verilog','Docker','PostgreSQL','MongoDB','Oracle SQL'],'cpu']]
+.map(([h,t,p],i)=>`<div class="pill"><i></i><div><h3>${h}</h3>${tags(t)}</div>${art(p,i+1,'preserveAspectRatio="xMidYMid slice"')}</div>`).join('');
+$('pl').innerHTML=P.map(([t,x,k,c,p,u],i)=>`<article class="tile"><h3>${t}${u?`<a href="${u}" aria-label="View code for ${t}"><svg viewBox="0 0 16 16"><path d="M3 13 13 3M5 3h8v8"/></svg></a>`:''}</h3>${tags(k.split(', '))}${art(p,i+(i>>1))}<p>${x}</p></article>`).join('');
+$('al').innerHTML=A.map(([t,o,y,c],i)=>`<div class="row" data-c="${c}"><em style="font-style:normal">${String(i+1).padStart(2,'0')}</em><b>${t}</b><span>${o}</span><time>${y}</time></div>`).join('');
+let cat='All',all=false;const rows=[...$('al').children];
+const show=()=>{const m=rows.filter(r=>cat==='All'||r.dataset.c===cat);rows.forEach(r=>r.hidden=true);m.slice(0,all?99:8).forEach(r=>r.hidden=false);$('more').hidden=m.length<=8;$('more').textContent=all?'Show fewer':'Show all '+m.length};
+$('af').innerHTML=['All',...new Set(A.map(a=>a[3]))].map((c,i)=>`<button type="button" aria-pressed="${!i}">${c}</button>`).join('');
+$('af').onclick=e=>{const b=e.target.closest('button');if(!b)return;cat=b.textContent;all=false;for(const x of $('af').children)x.setAttribute('aria-pressed',x===b);show()};
+$('more').onclick=()=>{all=!all;show()};show();
+
+// pen stroke picture
+const B=(p,t)=>[0,1].map(i=>(1-t)**3*p[0][i]+3*(1-t)**2*t*p[1][i]+3*(1-t)*t*t*p[2][i]+t**3*p[3][i]);
+const pen=[[80,250],[0,620],[440,660],[530,450]];let s='';
+for(let k=0;k<70;k++){const a=B(pen,k/70),b=B(pen,(k+1.15)/70);s+=`M${a[0]-25} ${a[1]+31}L${a[0]+25} ${a[1]-31}L${b[0]+25} ${b[1]-31}L${b[0]-25} ${b[1]+31}Z`}
+const N=[[250,310,32],[330,225,24],[430,285,20],[390,140,16],[500,185,16],[540,320,13],[465,385,13],[550,100,10],[295,130,11]];
+$('art').innerHTML=`<path d="${s}" fill="${K}" stroke="${K}"/>`+[[0,1],[1,2],[1,3],[2,4],[3,4],[2,5],[4,5],[2,6],[5,6],[4,7],[3,8],[1,8]].map(([a,b])=>`<path d="M${N[a][0]} ${N[a][1]}L${N[b][0]} ${N[b][1]}" stroke="#fff" stroke-width="2"/>`).join('')+N.map(([x,y,r],i)=>`<path d="M${x} ${y-r}L${x+r} ${y}L${x} ${y+r}L${x-r} ${y}Z" fill="${i?'#fff':Y}"/>`).join('');
+
+// statement fills in as it scrolls past
+const say=document.querySelector('.say');say.innerHTML=say.textContent.split(' ').map(w=>`<span>${w}</span>`).join(' ');const ws=[...say.children];
+const onScroll=()=>{const r=say.getBoundingClientRect(),q=(innerHeight*.85-r.top)/(r.height*.95);ws.forEach((w,i)=>w.classList.toggle('on',still||i/ws.length<q));$('top').classList.toggle('on',scrollY>500)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+if(!still&&!document.hidden)for(const e of document.querySelectorAll('[data-n]')){const n=+e.dataset.n,t0=performance.now();const f=t=>{const q=Math.max(0,Math.min(1,(t-t0)/1400));e.textContent=Math.round(n*q);if(q<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+const m=$('menu');$('mo').onclick=()=>m.showModal();m.onclick=e=>{if(e.target.closest('a,.x'))m.close()};
+}
+</script>
+</body>
+</html>
