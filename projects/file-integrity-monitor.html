@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>File Integrity Monitor, Fatima Marayam</title>
-<meta name="description" content="Detects unauthorized file changes in real time by checking hashes.">
+<meta name="description" content="A desktop app that raises an alert when somebody changes, deletes or adds a file.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="File Integrity Monitor">
-<meta property="og:description" content="Detects unauthorized file changes in real time by checking hashes.">
+<meta property="og:description" content="A desktop app that raises an alert when somebody changes, deletes or adds a file.">
 <meta property="og:url" content="https://fatimamarayam.github.io/projects/file-integrity-monitor.html">
 <meta property="og:image" content="https://fatimamarayam.github.io/share/file-integrity-monitor.jpg">
 <meta property="og:image:width" content="1600">
@@ -22,12 +22,13 @@
 <header><a class="logo" href="../"><svg viewBox="0 0 44 30" aria-hidden="true"><path d="M29 1 43 15 29 29 15 15Z" fill="#c8ff00"/><path d="M15 1 29 15 15 29 1 15Z" fill="#ff4d00"/></svg>Fatima</a><a href="../">All projects</a></header>
 <main>
 <h1>File Integrity Monitor</h1>
-<p class="lead">Detects unauthorized file changes in real time by checking hashes.</p>
-<figure><img src="../share/file-integrity-monitor.jpg" width="1600" height="836" alt="Illustration for File Integrity Monitor"></figure>
+<p class="lead">A desktop app that raises an alert when somebody changes, deletes or adds a file.</p>
+<figure class="ui"><img src="../share/file-integrity-monitor.jpg" width="1600" height="836" alt="Dashboard after three changes in a test folder"><figcaption>Dashboard after three changes in a test folder. Shown with sample data.</figcaption></figure>
 <div class="body">
-<section><h2>What I did</h2><ul class="did"><li>Compares the hash of each file to find changes nobody approved.</li><li>Automated the monitoring, so tampering is noticed in real time.</li></ul></section>
-<aside><p class="meta"><b>Built with</b>Bash, Python, Kali Linux</p></aside>
+<section><h2>What it does</h2><ul class="did"><li>Stores a SHA-256 hash of every file as the known good state.</li><li>Watches folders live and also checks them with a full scan.</li><li>Rates each alert as high, medium or low and keeps an audit log.</li><li>Exports the alerts, the logs and the stored hashes as CSV.</li></ul></section>
+<aside><div class="fact"><b>3</b>kinds of change: modified, deleted, new</div><p class="meta"><b>Built with</b>Python, CustomTkinter, watchdog, SQLite</p><a class="btn" href="https://github.com/fatimamarayam/semester-projects/tree/main/file-integrity-monitor">View the code</a></aside>
 </div>
+<div class="more"><figure class="ui"><img src="../media/file-integrity-monitor-2.jpg" width="1600" height="900" loading="lazy" alt="Alerts with their severity"><figcaption>Alerts with their severity. Shown with sample data.</figcaption></figure></div>
 <nav class="next" aria-label="More projects"><a href="../">All projects</a><a href="linux-hardening.html">Next: Linux Hardening</a></nav>
 </main>
 </body>

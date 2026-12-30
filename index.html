@@ -103,8 +103,8 @@ header .w{display:flex;align-items:center;justify-content:space-between;gap:16px
 .row{display:grid;grid-template-columns:70px minmax(0,1.250fr) minmax(0,1fr) 110px;gap:20px;padding:24px 0;border-bottom:1px solid #1f2226;font-size:21px;align-items:baseline;transition:color .2s}
 .row:hover{color:var(--lime)}
 .cp{padding-block:40px 110px}.cp h2{font:700 clamp(34px,4.500vw,60px)/1.05 Phudu,Impact,sans-serif;text-transform:uppercase;margin:0 0 26px}
-.cp a{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr) minmax(0,250px);gap:24px;align-items:baseline;padding:18px 0;border-top:1px solid #cfcfcf;text-decoration:none;color:inherit}
-.cp a:last-child{border-bottom:1px solid #cfcfcf}.cp b{font-size:21px;overflow-wrap:break-word}.cp span{font-size:18px}.cp i{font-style:normal;font-size:16px;color:#5c5c5c;text-align:right}
+.cg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 28px}.cp a{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit}.cp img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid #cfcfcf;margin-bottom:10px;box-sizing:border-box}
+.cp b{font-size:21px;overflow-wrap:break-word}.cp span{font-size:18px}.cp i{font-style:normal;font-size:16px;color:#5c5c5c}
 .cp a:hover b{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:#ff4d00;text-underline-offset:5px}
 .row span{color:#b9bdc3;font-size:18px}.row time{text-align:right;font-size:18px}
 #more{margin-top:34px;background:#fff;color:var(--k);font-weight:700}
@@ -131,7 +131,7 @@ footer .w{padding-block:clamp(72px,9vw,130px) 32px}
 .pill{grid-template-columns:minmax(0,1fr);border-radius:40px;padding:26px}.pill>svg{order:-1}
 .cards{row-gap:28px;padding-top:26vw}.cards article:nth-child(n){margin-top:0}
 .works{padding-block:64px}.works>.big{position:static;height:auto;margin-bottom:-22vw}
-.row{grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;font-size:18px;padding:18px 0}.row em{display:none}.cp a{grid-template-columns:minmax(0,1fr);gap:3px;padding:16px 0}.cp i{text-align:left}.row span{grid-row:2;grid-column:1/-1;font-size:16px}.row time{font-size:16px}
+.row{grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;font-size:18px;padding:18px 0}.row em{display:none}.cg{grid-template-columns:minmax(0,1fr);gap:34px}.row span{grid-row:2;grid-column:1/-1;font-size:16px}.row time{font-size:16px}
 #top{right:16px;bottom:16px}}
 @media(max-width:420px){.hr .btn{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mq div{animation:none}*{transition:none!important}}
@@ -150,7 +150,7 @@ footer .w{padding-block:clamp(72px,9vw,130px) 32px}
 <div class="w"><div class="stage">
 <div class="hi tile"><h2>Hello! I’m Fatima, an AI and full-stack developer.</h2><ul><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1v6M10 13v6M1 10h6M13 10h6"/></svg>AI agents</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1v6M10 13v6M1 10h6M13 10h6"/></svg>Web development</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1v6M10 13v6M1 10h6M13 10h6"/></svg>Cybersecurity</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1v6M10 13v6M1 10h6M13 10h6"/></svg>Mobile apps</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1v6M10 13v6M1 10h6M13 10h6"/></svg>Calligraphy and art</li></ul></div>
 <svg class="me" viewBox="110 0 620 655" role="img" aria-label="Fatima Marayam"><defs><filter id="sf"><feGaussianBlur stdDeviation="1.6"/></filter><mask id="mk" maskUnits="userSpaceOnUse" x="0" y="0" width="800" height="800"><path filter="url(#sf)" fill="#fff" d="M392 13C432 12 462 32 475 60C485 82 486 108 485 135C483 165 490 190 497 218C504 250 508 275 514 297C528 303 540 306 556 311C585 320 612 335 621 352C625 362 622 370 624 378C640 420 652 470 664 525C675 575 690 615 699 652L699 670L139 670C142 640 146 610 150 575C157 530 168 480 180 435C190 395 200 365 214 349C228 338 250 334 267 330L269 308C258 300 250 294 244 287C262 272 262 232 270 210C278 188 290 172 299 158C294 130 294 96 303 70C317 32 352 13 392 13Z"/></mask></defs><image href="photo.jpg" width="800" height="800" mask="url(#mk)"/></svg>
-<div class="st tile"><div class="tile"><span class="num" data-n="40">12</span>Projects built</div><div class="tile kk"><span class="num" data-n="33">33</span>Awards and certificates</div><div class="tile"><span class="num" data-n="11">11</span>Universities at Codex, the event I led</div></div>
+<div class="st tile"><div class="tile"><span class="num" data-n="42">12</span>Projects built</div><div class="tile kk"><span class="num" data-n="33">33</span>Awards and certificates</div><div class="tile"><span class="num" data-n="11">11</span>Universities at Codex, the event I led</div></div>
 </div></div>
 <div class="line"></div>
 <div class="mid w"><p class="big">AI, security and data systems people can use.</p><a class="btn" href="#works">View projects</a></div>
@@ -169,34 +169,35 @@ footer .w{padding-block:clamp(72px,9vw,130px) 32px}
 <div class="w pills" id="sk"></div></section>
 
 <section id="works" class="works"><h2 class="big">Works</h2><div class="w cards" id="pl"></div></section>
-<section class="w cp" id="course"><h2>Course projects</h2>
-<a href="projects/campusway-3d.html"><b>CampusWay 3D</b><span>A 3D campus map in the browser that finds accessible and shaded walking routes.</span><i>HCI and Computer Graphics</i></a>
-<a href="projects/hostelcare.html"><b>HostelCare</b><span>Hostel complaints with a priority, a responsible person and a deadline.</span><i>Software Engineering</i></a>
-<a href="projects/lifeline.html"><b>LifeLine</b><span>A blood bank database where SQL rules refuse an unsafe match.</span><i>Database Systems</i></a>
-<a href="projects/logsentinel.html"><b>LogSentinel</b><span>Reads server logs, finds attacks and maps them to MITRE ATT&CK.</span><i>Cyber Security</i></a>
-<a href="projects/dawayaad.html"><b>DawaYaad</b><span>A medicine reminder app in English and Urdu that works offline.</span><i>Mobile App Development</i></a>
-<a href="projects/fleetmind.html"><b>FleetMind</b><span>Plans routes for warehouse robots so that they never collide.</span><i>Artificial Intelligence</i></a>
-<a href="projects/queuewise.html"><b>QueueWise</b><span>A simulation that shows how many doctors an OPD needs.</span><i>Probability and Statistics</i></a>
-<a href="projects/scopeguard.html"><b>ScopeGuard</b><span>A security scanner that only touches the targets its owner has approved.</span><i>Penetration Testing</i></a>
-<a href="projects/examgrid.html"><b>ExamGrid</b><span>Builds exam timetables without clashes through graph colouring.</span><i>Discrete Structure</i></a>
-<a href="projects/rescueroute.html"><b>RescueRoute</b><span>Finds the fastest way for ambulances and plans several stops.</span><i>Analysis of Algorithms</i></a>
-<a href="projects/frameguard.html"><b>FrameGuard</b><span>Motion detection for security cameras, written in assembly.</span><i>Computer Organization and Assembly</i></a>
-<a href="projects/eigenlab.html"><b>EigenLab</b><span>Matrix methods written from first principles and used on images.</span><i>Linear Algebra</i></a>
-<a href="projects/zaban.html"><b>Zaban</b><span>A compiler for a programming language with Roman Urdu keywords.</span><i>Compiler Construction</i></a>
-<a href="projects/taskforge.html"><b>TaskForge</b><span>A job supervisor for Linux with dependencies, limits and timeouts.</span><i>Operating Systems</i></a>
-<a href="projects/hostel-lighting.html"><b>Smart Hostel Lighting</b><span>Corridor lights that switch on only when it is dark and somebody is there.</span><i>Embedded Systems</i></a>
-<a href="projects/aquanode.html"><b>AquaNode</b><span>An irrigation controller that stays safe when a part fails.</span><i>Embedded Systems</i></a>
-<a href="projects/vaultkeeper.html"><b>VaultKeeper</b><span>An encrypted file vault with two-factor unlock and shared recovery.</span><i>Information Security</i></a>
-<a href="projects/ledgerdb.html"><b>LedgerDB</b><span>A small database engine with a B+ tree, transactions and SQL.</span><i>Advanced Database Systems</i></a>
-<a href="projects/searchcore.html"><b>SearchCore</b><span>A full-text search engine on hand-written data structures.</span><i>Data Structures</i></a>
-<a href="projects/creditsense.html"><b>CreditSense</b><span>Credit risk scoring that explains each decision and checks fairness.</span><i>Machine Learning</i></a>
-<a href="projects/netpulse-udp.html"><b>NetPulse UDP</b><span>Reliable file transfer over UDP, even when packets get lost.</span><i>Computer Networks</i></a>
-<a href="projects/regexforge.html"><b>RegexForge</b><span>Turns regular expressions into minimal automata and hides private data in logs.</span><i>Theory of Automata</i></a>
-<a href="projects/pipescope.html"><b>PipeScope</b><span>A simulator that shows every cycle of a five-stage MIPS pipeline.</span><i>Computer Architecture</i></a>
-<a href="projects/signalgate.html"><b>SignalGate</b><span>A traffic light controller, generated from its state table down to gates.</span><i>Digital Logic Design</i></a>
-<a href="projects/transithub.html"><b>TransitHub</b><span>A bus reservation engine built with design patterns.</span><i>Object Oriented Programming</i></a>
-<a href="projects/medstock.html"><b>MedStock</b><span>Pharmacy inventory and billing that never sells an expired batch.</span><i>Programming Fundamentals</i></a>
-<a href="projects/library-management-system.html"><b>Library Management System</b><span>A relational database for books, members, loans and fines.</span><i>Database Systems</i></a>
+<section class="w cp" id="course"><h2>Course projects</h2><div class="cg">
+<a href="projects/campusway-3d.html"><img src="thumb/campusway-3d.jpg" width="640" height="334" loading="lazy" alt=""><b>CampusWay 3D</b><span>A 3D campus map in the browser that finds accessible and shaded walking routes.</span><i>HCI and Computer Graphics</i></a>
+<a href="projects/hostelcare.html"><img src="thumb/hostelcare.jpg" width="640" height="334" loading="lazy" alt=""><b>HostelCare</b><span>Hostel complaints with a priority, a responsible person and a deadline.</span><i>Software Engineering</i></a>
+<a href="projects/lifeline.html"><img src="thumb/lifeline.jpg" width="640" height="334" loading="lazy" alt=""><b>LifeLine</b><span>A blood bank database where SQL rules refuse an unsafe match.</span><i>Database Systems</i></a>
+<a href="projects/logsentinel.html"><img src="thumb/logsentinel.jpg" width="640" height="334" loading="lazy" alt=""><b>LogSentinel</b><span>Reads server logs, finds attacks and maps them to MITRE ATT&CK.</span><i>Cyber Security</i></a>
+<a href="projects/dawayaad.html"><img src="thumb/dawayaad.jpg" width="640" height="334" loading="lazy" alt=""><b>DawaYaad</b><span>A medicine reminder app in English and Urdu that works offline.</span><i>Mobile App Development</i></a>
+<a href="projects/fleetmind.html"><img src="thumb/fleetmind.jpg" width="640" height="334" loading="lazy" alt=""><b>FleetMind</b><span>Plans routes for warehouse robots so that they never collide.</span><i>Artificial Intelligence</i></a>
+<a href="projects/queuewise.html"><img src="thumb/queuewise.jpg" width="640" height="334" loading="lazy" alt=""><b>QueueWise</b><span>A simulation that shows how many doctors an OPD needs.</span><i>Probability and Statistics</i></a>
+<a href="projects/scopeguard.html"><img src="thumb/scopeguard.jpg" width="640" height="334" loading="lazy" alt=""><b>ScopeGuard</b><span>A security scanner that only touches the targets its owner has approved.</span><i>Penetration Testing</i></a>
+<a href="projects/examgrid.html"><img src="thumb/examgrid.jpg" width="640" height="334" loading="lazy" alt=""><b>ExamGrid</b><span>Builds exam timetables without clashes through graph colouring.</span><i>Discrete Structure</i></a>
+<a href="projects/rescueroute.html"><img src="thumb/rescueroute.jpg" width="640" height="334" loading="lazy" alt=""><b>RescueRoute</b><span>Finds the fastest way for ambulances and plans several stops.</span><i>Analysis of Algorithms</i></a>
+<a href="projects/frameguard.html"><img src="thumb/frameguard.jpg" width="640" height="334" loading="lazy" alt=""><b>FrameGuard</b><span>Motion detection for security cameras, written in assembly.</span><i>Computer Organization and Assembly</i></a>
+<a href="projects/eigenlab.html"><img src="thumb/eigenlab.jpg" width="640" height="334" loading="lazy" alt=""><b>EigenLab</b><span>Matrix methods written from first principles and used on images.</span><i>Linear Algebra</i></a>
+<a href="projects/zaban.html"><img src="thumb/zaban.jpg" width="640" height="334" loading="lazy" alt=""><b>Zaban</b><span>A compiler for a programming language with Roman Urdu keywords.</span><i>Compiler Construction</i></a>
+<a href="projects/taskforge.html"><img src="thumb/taskforge.jpg" width="640" height="334" loading="lazy" alt=""><b>TaskForge</b><span>A job supervisor for Linux with dependencies, limits and timeouts.</span><i>Operating Systems</i></a>
+<a href="projects/hostel-lighting.html"><img src="thumb/hostel-lighting.jpg" width="640" height="334" loading="lazy" alt=""><b>Smart Hostel Lighting</b><span>Corridor lights that switch on only when it is dark and somebody is there.</span><i>Embedded Systems</i></a>
+<a href="projects/aquanode.html"><img src="thumb/aquanode.jpg" width="640" height="334" loading="lazy" alt=""><b>AquaNode</b><span>An irrigation controller that stays safe when a part fails.</span><i>Embedded Systems</i></a>
+<a href="projects/vaultkeeper.html"><img src="thumb/vaultkeeper.jpg" width="640" height="334" loading="lazy" alt=""><b>VaultKeeper</b><span>An encrypted file vault with two-factor unlock and shared recovery.</span><i>Information Security</i></a>
+<a href="projects/ledgerdb.html"><img src="thumb/ledgerdb.jpg" width="640" height="334" loading="lazy" alt=""><b>LedgerDB</b><span>A small database engine with a B+ tree, transactions and SQL.</span><i>Advanced Database Systems</i></a>
+<a href="projects/searchcore.html"><img src="thumb/searchcore.jpg" width="640" height="334" loading="lazy" alt=""><b>SearchCore</b><span>A full-text search engine on hand-written data structures.</span><i>Data Structures</i></a>
+<a href="projects/ludo.html"><img src="thumb/ludo.jpg" width="640" height="334" loading="lazy" alt=""><b>Ludo</b><span>A Ludo game for 2 to 4 players, drawn with OpenGL on hand-written data structures.</span><i>Data Structures</i></a>
+<a href="projects/creditsense.html"><img src="thumb/creditsense.jpg" width="640" height="334" loading="lazy" alt=""><b>CreditSense</b><span>Credit risk scoring that explains each decision and checks fairness.</span><i>Machine Learning</i></a>
+<a href="projects/netpulse-udp.html"><img src="thumb/netpulse-udp.jpg" width="640" height="334" loading="lazy" alt=""><b>NetPulse UDP</b><span>Reliable file transfer over UDP, even when packets get lost.</span><i>Computer Networks</i></a>
+<a href="projects/regexforge.html"><img src="thumb/regexforge.jpg" width="640" height="334" loading="lazy" alt=""><b>RegexForge</b><span>Turns regular expressions into minimal automata and hides private data in logs.</span><i>Theory of Automata</i></a>
+<a href="projects/pipescope.html"><img src="thumb/pipescope.jpg" width="640" height="334" loading="lazy" alt=""><b>PipeScope</b><span>A simulator that shows every cycle of a five-stage MIPS pipeline.</span><i>Computer Architecture</i></a>
+<a href="projects/signalgate.html"><img src="thumb/signalgate.jpg" width="640" height="334" loading="lazy" alt=""><b>SignalGate</b><span>A traffic light controller, generated from its state table down to gates.</span><i>Digital Logic Design</i></a>
+<a href="projects/transithub.html"><img src="thumb/transithub.jpg" width="640" height="334" loading="lazy" alt=""><b>TransitHub</b><span>A bus reservation engine built with design patterns.</span><i>Object Oriented Programming</i></a>
+<a href="projects/medstock.html"><img src="thumb/medstock.jpg" width="640" height="334" loading="lazy" alt=""><b>MedStock</b><span>Pharmacy inventory and billing that never sells an expired batch.</span><i>Programming Fundamentals</i></a>
+<a href="projects/library-management-system.html"><img src="thumb/library-management-system.jpg" width="640" height="334" loading="lazy" alt=""><b>Library Management System</b><span>A relational database for books, members, loans and fines.</span><i>Database Systems</i></a></div>
 </section>
 
 <section id="awards" class="blk"><div class="w aw"><h2>Awards and certificates</h2><div class="fl" id="af" role="group" aria-label="Filter awards"></div><div id="al"></div><button id="more" type="button">Show all</button></div></section>
@@ -240,7 +241,7 @@ const P=[
 ['Smart Diet Recommendation','Machine learning that suggests personal diet plans from user inputs.','Python, Scikit-learn, Pandas','AI','diet','smart-diet-recommendation'],
 ['AI Virtual Classroom','Automated attendance tracking and instant answers to student questions.','Python, Jupyter Notebook','AI','cls','ai-virtual-classroom'],
 ['Alumora','A campus app where students find mentors and jobs, alumni give back and teachers run their own board.','Flutter, Dart, Firebase','Web and mobile','app','alumora'],
-['File Integrity Monitor','Detects unauthorized file changes in real time by checking hashes.','Bash, Python, Kali Linux','Security and networks','fim','file-integrity-monitor'],
+['File Integrity Monitor','A desktop app that raises an alert when somebody changes, deletes or adds a file.','Python, CustomTkinter, SQLite','Security and networks','fim','file-integrity-monitor'],
 ['Linux Hardening','Security auditing and runtime threat detection for Linux systems.','Lynis, Falco, Bash','Security and networks','sec','linux-hardening'],
 ['Enterprise VoIP Network','A simulated company network with voice calls and traffic priorities.','Cisco Packet Tracer, Wireshark','Security and networks','voip','enterprise-voip-network'],
 ['RISC-V Processor','A 5-stage pipelined processor, designed and verified in simulation.','Verilog, ModelSim','Systems','cpu','risc-v-processor'],
@@ -288,7 +289,7 @@ const art=(p,i,x='')=>{const [bg,s]=pal[i%3];return `<svg viewBox="0 0 400 180" 
 const tags=a=>`<ul class="tags">${a.map(t=>`<li>${t}</li>`).join('')}</ul>`;
 $('sk').innerHTML=[['AI and data',['LangGraph','LangChain','Scikit-learn','Pandas','n8n'],'lead'],['Web and mobile',['Python','Flask','FastAPI','React','JavaScript','Flutter'],'app'],['Security and networks',['Linux','Nmap','Lynis','Falco','Wireshark','Packet Tracer'],'sec'],['Systems and databases',['C++','Verilog','Docker','PostgreSQL','MongoDB','Oracle SQL'],'cpu']]
 .map(([h,t,p],i)=>`<div class="pill"><i></i><div><h3>${h}</h3>${tags(t)}</div>${art(p,i+1,'preserveAspectRatio="xMidYMid slice"')}</div>`).join('');
-const shots={lead:['leadora','Leadora dashboard with a fit score for each lead'],cv:['cv-analyzer','Century CV Analyzer hiring dashboard'],net:['netpulse','NetPulse dashboard with live device status'],lens:['service-lens','ServiceLens scan result for a practice website'],app:['alumora','Alumora student home with jobs and alumni']};
+const shots={fim:['file-integrity-monitor','Dashboard with alerts for changed files'],lead:['leadora','Leadora dashboard with a fit score for each lead'],cv:['cv-analyzer','Century CV Analyzer hiring dashboard'],net:['netpulse','NetPulse dashboard with live device status'],lens:['service-lens','ServiceLens scan result for a practice website'],app:['alumora','Alumora student home with jobs and alumni']};
 $('pl').innerHTML=P.map(([t,x,k,c,p,u],i)=>`<article class="tile"><h3>${t}${u?`<a href="projects/${u}.html" aria-label="Open ${t}"><svg viewBox="0 0 16 16"><path d="M3 13 13 3M5 3h8v8"/></svg></a>`:''}</h3>${tags(k.split(', '))}${shots[p]?`<img class="shot" src="media/${shots[p][0]}.jpg" width="1280" height="720" loading="lazy" alt="${shots[p][1]}">`:art(p,i+(i>>1))}<p>${x}</p></article>`).join('');
 $('al').innerHTML=A.map(([t,o,y,c],i)=>`<div class="row" data-c="${c}"><em style="font-style:normal">${String(i+1).padStart(2,'0')}</em><b>${t}</b><span>${o}</span><time>${y}</time></div>`).join('');
 let cat='All',all=false;const rows=[...$('al').children];
